@@ -1,4 +1,2 @@
 <h1>WordHello Fauzia</h1>
-hjgjh
-jkhkjhk
-gjhg
+<h2>SMKN 05 SOLOK-SELATAN</h2>
